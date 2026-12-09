@@ -13,6 +13,8 @@ workflows:
     '.github/workflows/python-app.yml':
         - 'actions/checkout@v4.4.0'
         - 'astral-sh/setup-uv@v1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
