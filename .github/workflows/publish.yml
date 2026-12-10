@@ -35,7 +35,7 @@ jobs:
         fi
 
     - name: Install the latest version of uv
-      uses: astral-sh/setup-uv@v1
+      uses: astral-sh/setup-uv@v1.0.7
       with:
         version: "latest"
 
@@ -49,4 +49,4 @@ jobs:
         gh release upload ${{ github.event.release.tag_name }} dist/*
   
     - name: Publish package to PyPI
-      uses: pypa/gh-action-pypi-publish@release/v1
+      uses: pypa/gh-action-pypi-publish@v1.14.3
