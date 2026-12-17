@@ -38,6 +38,7 @@ jobs:
       uses: astral-sh/setup-uv@v1.0.7
       with:
         version: "latest"
+        enable-cache: false
 
     - name: Build Package
       run: uv build
