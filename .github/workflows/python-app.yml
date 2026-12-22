@@ -15,10 +15,10 @@ jobs:
         python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v4.4.0
 
     - name: Install the latest version of uv
-      uses: astral-sh/setup-uv@v1
+      uses: astral-sh/setup-uv@v1.0.7
       with:
         version: "latest"
 
